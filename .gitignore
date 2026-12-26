@@ -1,0 +1,13 @@
+# Secrets
+.env
+
+# Images : elles sont déjà dans les PDF
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.svg
+
+# macOS
+.DS_Store
